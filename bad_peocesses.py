@@ -1,0 +1,31 @@
+def get_processes():
+    processes = [
+        'teamviewer', 'anydesk', 'vnc', 'rdp', 'remote', 'vpn',
+        'autohotkey', 'tor', 'sikuli', 'proxy', 'nmap', 'hydra', 'burpsuite', 'electrum',
+        'ammyyadmin', 'chrome-remote-desktop', 'remotedesktop', 'openvpn', 'wireguard',
+        'proxycap', 'ccproxy', 'shadowsocks', 'wireshark', 'tcpdump', 'fiddler',
+        'charles', 'mitmproxy', 'metasploit', 'msfconsole', 'hashcat', 'johntheripper',
+        'monero-wallet', 'whonix', 'tails', 'cheatengine', 'ollydbg', 'x64dbg',
+        'ida', 'processhacker', 'captchasolver', 'accountcreator', 'massmailer',
+        'smsbomber', 'keylogger', 'spyrix', 'refog', 'perfectkeylogger', 'neospy',
+        'powershell', 'cmd', 'python', 'pythonw', 'perl', 'tclsh',
+        'wscript', 'cscript', 'macrocreator', 'botengine', 'ui.vision',
+        'rdpclient', 'realvnc', 'tightvnc', 'ultravnc', 'chrome-remotedesktop-host',
+        'metasploit-framework', 'hydra-gtk', 'burpsuite-pro', 'electrum-ltc',
+        'electrum-doge', 'monero-gui', 'tor-browser', 'torbutton', 'torlauncher',
+        'privoxy', 'squid', '3proxy', 'softether', 'strongswan', 'pptpd',
+        'l2tpd', 'openconnect', 'stunnel', 'socat', 'dante', 'microsocks',
+        'ngrok', 'pagekite', 'localtunnel', 'serveo', 'cpolar',
+        'wireshark-qt', 'dumpcap', 'tshark', 'sharkd', 'ettercap',
+        'bettercap', 'zanti', 'kismet', 'aircrack-ng', 'reaver',
+        'pixiewps', 'wifite', 'fern-wifi-cracker', 'wifiphisher',
+        'beef-xss', 'sqlmap', 'commix', 'exploitdb', 'searchsploit',
+        'patator', 'medusa', 'crowbar', 'hydras', 'thc-hydra',
+        'john', 'oclhashcat', 'cuda-hashcat', 'maskprocessor', 'statsprocessor',
+        'passgen', 'wordlistctl', 'cewl', 'cupp', 'rsmangler',
+        'maltego', 'theharvester', 'dnsenum', 'sublist3r', 'amass',
+        'knock', 'dnsmap', 'masscan', 'zmap', 'scanless',
+        'dnsrecon', 'dnswalk', 'fierce', 'recon-ng', 'sparta',
+        'nmap-zenmap', 'zenmap', 'nmapfe', 'nmap-gui', 'zenmap-bin'
+    ]
+    return processes
